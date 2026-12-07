@@ -210,7 +210,95 @@ img {
 	z-index: 0;
 }
 
-@media (max-width: 1000px) {
+@media (min-width: 400px) {
+	.choose-difficulty,
+	.win-modal {
+		width: 90%;
+		height: 50%;
+	}
+
+	.choose-difficulty h1 {
+		font-size: 1rem;
+	}
+	.difficulty-header {
+		font-size: 0.7rem;
+		margin-bottom: 30px;
+	}
+	.difficulty-btn {
+		font-size: 1rem;
+		width: 60%;
+	}
+
+	.game-board {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 5px;
+	}
+
+	img {
+		width: 80px;
+		height: 80px;
+	}
+
+	.restart-btn {
+		width: 100%;
+	}
+
+	.win-modal h2 {
+		font-size: 1.7rem;
+	}
+
+	.win-modal p {
+		font-size: 1rem;
+	}
+
+	.play-again-btn,
+	.difficulty-change-btn {
+		width: 70%;
+	}
+}
+
+@media (min-width: 700px) {
+	.choose-difficulty h1 {
+		font-size: 1.2rem;
+	}
+	.difficulty-header {
+		font-size: 1rem;
+		margin-bottom: 30px;
+	}
+	.difficulty-btn {
+		font-size: 1rem;
+		width: 45%;
+	}
+
+	.game-board {
+		grid-template-columns: repeat(4, 1fr);
+		gap: 10px;
+	}
+
+	img {
+		width: 120px;
+		height: 120px;
+	}
+
+	.restart-btn {
+		width: 100%;
+	}
+
+	.win-modal h2 {
+		font-size: 2.2rem;
+	}
+
+	.win-modal p {
+		font-size: 1.1rem;
+	}
+
+	.play-again-btn,
+	.difficulty-change-btn {
+		width: 80%;
+	}
+}
+
+@media (min-width: 1000px) {
 	.choose-difficulty h1 {
 		font-size: 3rem;
 		margin-bottom: 10px;
@@ -229,92 +317,6 @@ img {
 
 	.win-modal p {
 		font-size: 1.3rem;
-	}
-
-	.play-again-btn,
-	.difficulty-change-btn {
-		width: 70%;
-	}
-}
-
-@media (max-width: 700px) {
-	.choose-difficulty h1 {
-		font-size: 1.2rem;
-	}
-	.difficulty-header {
-		font-size: 1rem;
-		margin-bottom: 30px;
-	}
-	.difficulty-btn {
-		font-size: 1rem;
-		width: 45%;
-	}
-
-	.game-board {
-		grid-template-columns: repeat(2, 1fr);
-		gap: 10px;
-	}
-
-	img {
-		width: 120px;
-		height: 120px;
-	}
-
-	.restart-btn {
-		width: 100%;
-	}
-
-	.win-modal h2 {
-		font-size: 2.2rem;
-	}
-
-	.win-modal p {
-		font-size: 1.1rem;
-	}
-
-	.play-again-btn,
-	.difficulty-change-btn {
-		width: 70%;
-	}
-}
-
-@media (max-width: 400px) {
-	.choose-difficulty {
-		width: 80%;
-	}
-
-	.choose-difficulty h1 {
-		font-size: 1rem;
-	}
-	.difficulty-header {
-		font-size: 0.7rem;
-		margin-bottom: 30px;
-	}
-	.difficulty-btn {
-		font-size: 1rem;
-		width: 60%;
-	}
-
-	.game-board {
-		grid-template-columns: repeat(3, 1fr);
-		gap: 10px;
-	}
-
-	img {
-		width: 120px;
-		height: 120px;
-	}
-
-	.restart-btn {
-		width: 100%;
-	}
-
-	.win-modal h2 {
-		font-size: 2.2rem;
-	}
-
-	.win-modal p {
-		font-size: 1.1rem;
 	}
 
 	.play-again-btn,
