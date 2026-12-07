@@ -34,5 +34,25 @@ export const data = {
 			name: "dog-6",
 			image: "images/dog6.jpg",
 		},
+		{
+			id: 7,
+			name: "dog-7",
+			image: "images/dog7.jpg",
+		},
+		{
+			id: 8,
+			name: "dog-8",
+			image: "images/dog8.jpg",
+		},
+		{
+			id: 9,
+			name: "dog-9",
+			image: "images/dog9.jpg",
+		},
+		{
+			id: 10,
+			name: "dog-10",
+			image: "images/dog10.jpg",
+		},
 	],
 };

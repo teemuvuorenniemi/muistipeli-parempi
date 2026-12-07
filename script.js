@@ -57,11 +57,11 @@ function difficulty(e) {
 	const targetID = e.target.id;
 
 	if (targetID === difficultyEasyBtn.id) {
-		pairCount = 2;
-	} else if (targetID === difficultyMediumBtn.id) {
 		pairCount = 4;
-	} else if (targetID === difficultyHardBtn.id) {
+	} else if (targetID === difficultyMediumBtn.id) {
 		pairCount = 6;
+	} else if (targetID === difficultyHardBtn.id) {
+		pairCount = 8;
 	}
 
 	setGameBoard();

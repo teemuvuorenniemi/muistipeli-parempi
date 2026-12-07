@@ -57,20 +57,11 @@ img {
 
 /* general buttons */
 
-.play-again-btn {
-	background-color: rgb(236, 129, 52);
-	border: 1px solid black;
-}
-
-.play-again-btn:hover {
-	background-color: rgb(236, 105, 11);
-}
-
 .restart-btn,
 .play-again-btn,
 .difficulty-change-btn {
 	background-color: azure;
-	width: 50%;
+	width: 40%;
 	padding: 10px;
 	border: none;
 	border-radius: 5px;
@@ -86,15 +77,23 @@ img {
 	background-color: rgb(194, 206, 206);
 	color: white;
 }
+.play-again-btn {
+	background-color: rgb(236, 129, 52);
+	border: 1px solid black;
+}
+
+.play-again-btn:hover {
+	background-color: rgb(236, 105, 11);
+}
 
 /* modal default settings */
 
 .win-modal,
 .choose-difficulty {
+	max-width: 1000px;
 	margin: auto;
 	background-color: #fff9db;
 	height: 600px;
-	width: 50%;
 	border: none;
 	border-radius: 5px;
 	box-shadow: 0px 0px 16px 6px rgba(0, 0, 0, 0.3);
@@ -210,6 +209,8 @@ img {
 	z-index: 0;
 }
 
+/* responsivnes */
+
 @media (min-width: 400px) {
 	.choose-difficulty,
 	.win-modal {
@@ -230,13 +231,13 @@ img {
 	}
 
 	.game-board {
-		grid-template-columns: repeat(2, 1fr);
+		grid-template-columns: repeat(4, 1fr);
 		gap: 5px;
 	}
 
 	img {
-		width: 80px;
-		height: 80px;
+		width: 60px;
+		height: 60px;
 	}
 
 	.restart-btn {
@@ -258,6 +259,11 @@ img {
 }
 
 @media (min-width: 700px) {
+	.choose-difficulty {
+		width: 80%;
+		height: 50%;
+	}
+
 	.choose-difficulty h1 {
 		font-size: 1.2rem;
 	}
@@ -284,6 +290,10 @@ img {
 		width: 100%;
 	}
 
+	.win-modal {
+		height: 500px;
+	}
+
 	.win-modal h2 {
 		font-size: 2.2rem;
 	}
@@ -294,11 +304,17 @@ img {
 
 	.play-again-btn,
 	.difficulty-change-btn {
-		width: 80%;
+		width: 50%;
 	}
 }
 
 @media (min-width: 1000px) {
+	.choose-difficulty,
+	.win-modal {
+		width: 90%;
+		height: 80%;
+	}
+
 	.choose-difficulty h1 {
 		font-size: 3rem;
 		margin-bottom: 10px;
@@ -311,6 +327,11 @@ img {
 		font-size: 1.3rem;
 	}
 
+	.game-board {
+		grid-template-columns: repeat(4, 1fr);
+		gap: 10px;
+	}
+
 	.win-modal h2 {
 		font-size: 3rem;
 	}
@@ -321,6 +342,6 @@ img {
 
 	.play-again-btn,
 	.difficulty-change-btn {
-		width: 70%;
+		width: 40%;
 	}
 }
