@@ -12,6 +12,7 @@ body {
 	justify-content: center;
 	align-items: center;
 	position: relative;
+	overflow: hidden;
 }
 
 img {
@@ -212,14 +213,20 @@ img {
 /* responsivnes */
 
 @media (min-width: 400px) {
+	.difficulty-container {
+		justify-content: center;
+		margin-top: -40px;
+	}
+
 	.choose-difficulty,
 	.win-modal {
 		width: 90%;
-		height: 50%;
+		height: 60%;
 	}
 
 	.choose-difficulty h1 {
-		font-size: 1rem;
+		font-size: 1.2rem;
+		margin-top: 50px;
 	}
 	.difficulty-header {
 		font-size: 0.7rem;
@@ -236,8 +243,8 @@ img {
 	}
 
 	img {
-		width: 60px;
-		height: 60px;
+		width: 80px;
+		height: 80px;
 	}
 
 	.restart-btn {
@@ -309,6 +316,9 @@ img {
 }
 
 @media (min-width: 1000px) {
+	.difficulty-container {
+		margin-top: -100px;
+	}
 	.choose-difficulty,
 	.win-modal {
 		width: 90%;
